@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sgenterpriseofficial1-sg.github.io/sggroup/sitemap.xml
